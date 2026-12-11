@@ -1,0 +1,29 @@
+{
+  "class_names": [
+    "Battery",
+    "Cardboard",
+    "Food Organics",
+    "Glass",
+    "Metal",
+    "Misc Trash",
+    "Paper",
+    "Plastic",
+    "Shoes",
+    "Textile",
+    "Vegetation"
+  ],
+  "img_size": 224,
+  "dataset": "RealWaste (UCI id 908, landfill photos) + Garbage Classification (Kaggle, web photos)",
+  "model": "MobileNetV2 (ImageNet) + custom classifier, fine-tuned",
+  "num_train": 6464,
+  "num_val": 1385,
+  "num_test": 1386,
+  "test_accuracy": 0.925,
+  "test_accuracy_without_tta": 0.9113,
+  "test_macro_precision": 0.9254,
+  "test_macro_recall": 0.9282,
+  "test_macro_f1": 0.9264,
+  "test_accuracy_landfill_photos": 0.8916,
+  "test_accuracy_web_photos": 0.9484,
+  "not_waste_threshold": 0.5961
+}

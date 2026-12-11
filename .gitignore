@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+.env
+.DS_Store
+Thumbs.db
+Untitled.ipynb
+sample_test_images/
+confusion_matrix.png
+training_curves.png
