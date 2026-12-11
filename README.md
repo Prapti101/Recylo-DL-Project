@@ -1,3 +1,14 @@
+
+---
+title: Recylo
+emoji: ♻️
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # ♻️ Recylo – Smart Waste Object Recognition and Segregation System
 
 Upload or snap a photo of a waste item. The CNN recognises it, and the website tells you the waste type, whether it is
